@@ -1,1 +1,2 @@
-"hello world, i am a student"
+"hello world, i am a student."
+"I like eating and playing"
